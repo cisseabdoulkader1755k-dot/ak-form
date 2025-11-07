@@ -1,0 +1,68 @@
+
+form{
+    padding: 20px;
+    border: 1px dashed black;
+    width: fit-content;
+    margin: auto;
+    transition: background-color, box-shadow 0.2s;
+}
+
+form:hover {
+    box-shadow: 5px 5px 15px gray
+}
+
+form p:not(:last-child),
+form label,
+form button{
+    font-size: 1.3rem;
+}
+form button{
+    padding: 2px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form .input-field{
+   display: flex;
+   margin-top:10px ;
+   margin-bottom: 10px;
+}
+
+form input,
+form .input-field input{
+    width: 100%;
+    font-size: 1.5rem;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: none;
+    outline: none;
+    border: 1px solid black;
+}
+
+form input:focus{
+    border: 2px solid paleturquoise;
+    transition: border 0.2s;
+    height: 6vh;
+    max-height: 40px;
+}
+
+form input.confirmation{
+    text-align: center;
+}
+
+form .input-field input{
+    flex: 1;
+    margin-right: 10px;
+    margin-bottom: 0;
+}
+
+form .input-field input:focus{
+   border: 2px solid paleturquoise;
+   transition: border 0.2s;
+}
+
+form p.title {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 10px;
+}

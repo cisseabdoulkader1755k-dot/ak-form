@@ -1,0 +1,111 @@
+.login-form .title{
+    font-size: 3rem;
+}
+
+.login-form{
+    display: flex;
+    column-gap: 2vh;
+    max-width: 1300px;
+}
+
+.login-form form{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: paleturquoise;
+    transition: background-color, box-shadow 0.2s;
+    
+}
+
+.login-form form:hover{
+    background-color: white;
+    box-shadow: 5px 5px 15px gray
+}
+
+.login-form form input{
+    width:85% ;
+    height: 6vh;
+    max-height: 40px;
+    border: none;
+    outline: none;
+    border: 1px dashed black;
+    margin-top: 2vh;
+    transition: border 0.2s;
+    font-size: 1.2rem;
+    padding: 5px;
+}
+.login-form form input:focus{
+    border: 2px solid paleturquoise;
+}
+
+
+
+.login-form form button{
+    width: fit-content;
+    padding: 7px;
+    font-size: 1.2rem;
+    margin-top: 2vh;
+    border: none;
+    color: white;
+    background-color: rgb(146, 201, 201);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.login-form form button:active{
+    color:rgb(146, 201, 201) ;
+    background-color: white;
+}
+.login-form .start-sign-up {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 2vh;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: paleturquoise;
+    color: white;
+    transition: background-color,box-shadow 0.2s;
+}
+
+.login-form .start-sign-up:hover{
+    background-color: white;
+    color: black;
+    box-shadow: 5px 5px 15px gray
+}
+
+.login-form .start-sign-up p:last-child{
+    font-size: 1.2rem;
+}
+
+.icons{
+    display: flex;
+    column-gap: 10px;
+    align-items: center;
+    font-size: 1rem;
+    margin-top: 2vh;
+}
+.icons svg {
+ font-size: 1.5rem;
+}
+
+.icons a{
+    
+    border: 1px solid paleturquoise;
+    border-radius: 50%;
+    padding: 10px;
+    font-size: 0.8rem;
+    transition: background-color 0.2s;
+}
+
+.icons a:active{
+  background-color: grey;
+}

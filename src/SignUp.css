@@ -1,0 +1,113 @@
+.sign-up-form .title {
+    font-size: 3rem;
+}
+
+.sign-up-form {
+    display: flex;
+    column-gap: 2vh;
+    max-width: 1300px;
+}
+
+.sign-up-form form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: paleturquoise;
+    transition: background-color, box-shadow 0.2s;
+
+}
+
+.sign-up-form form:hover {
+    background-color: white;
+    box-shadow: 5px 5px 15px gray
+}
+
+.sign-up-form form input {
+    width: 85%;
+    height: 6vh;
+    max-height: 40px;
+    border: none;
+    outline: none;
+    border: 1px dashed black;
+    margin-top: 2vh;
+    transition: border 0.2s;
+    font-size: 1.2rem;
+    padding: 5px;
+}
+
+.sign-up-form form input:focus {
+    border: 2px solid paleturquoise;
+}
+
+.sign-up-form form button {
+    width: fit-content;
+    padding: 7px;
+    font-size: 1.2rem;
+    margin-top: 2vh;
+    border: none;
+    color: white;
+    background-color: rgb(146, 201, 201);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.sign-up-form form button:active {
+    color: rgb(146, 201, 201);
+    background-color: white;
+}
+
+.sign-up-form .start-login {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 2vh;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: paleturquoise;
+    color: white;
+    transition: background-color, box-shadow 0.2s;
+}
+
+.sign-up-form .start-login:hover {
+    background-color: white;
+    color: black;
+    box-shadow: 5px 5px 15px gray
+}
+
+.sign-up-form .start-login p.prev-page,
+.sign-up-form .start-login a label{
+    font-size:1.3rem ;
+}
+
+.sign-up-form .start-login a:not(:first-child){
+    display: flex;
+    column-gap: 10px;
+    cursor: pointer;
+    /* justify-content: center; */
+}
+
+.sign-up-form .start-login a svg{
+    font-size: 1.5rem ;
+}
+
+.sign-up-form .start-login a label{
+    cursor: pointer;
+}
+
+a {
+
+    transition: background-color 0.2s;
+}
+
+a:active {
+    background-color: grey;
+}
+
